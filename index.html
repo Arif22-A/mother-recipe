@@ -7,6 +7,7 @@
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
+
 <style>
 * {
   margin: 0;
@@ -125,6 +126,23 @@ footer:hover {
   background: rgba(255,255,255,0.06);
   transition: 0.3s;
 }
+
+.download-btn {
+  margin-top: 15px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
 </style>
 </head>
 
@@ -183,6 +201,9 @@ footer:hover {
 <li>Masukkan mie & topping</li>
 </ol>
 </div>
+  <button class="download-btn" onclick="downloadCard(this)">
+📥 Download Recipe
+</button>
 </div>
 
 <div class="card">
@@ -215,6 +236,9 @@ footer:hover {
 <li>Finish dengan minyak cabai</li>
 </ol>
 </div>
+  <button class="download-btn" onclick="downloadCard(this)">
+📥 Download Recipe
+</button>
 </div>
 
 
@@ -264,6 +288,9 @@ footer:hover {
 <li>Sajikan dengan mie dan ayam katsu di atasnya</li>
 </ol>
 </div>
+  <button class="download-btn" onclick="downloadCard(this)">
+📥 Download Recipe
+</button>
 </div>
 
 
@@ -319,6 +346,9 @@ footer:hover {
 <li>Tambahkan mie dan topping</li>
 </ol>
 </div>
+  <button class="download-btn" onclick="downloadCard(this)">
+📥 Download Recipe
+</button>
 </div>
 
 
@@ -375,6 +405,9 @@ footer:hover {
 <li>Tambahkan mie & topping</li>
 </ol>
 </div>
+  <button class="download-btn" onclick="downloadCard(this)">
+📥 Download Recipe
+</button>
 </div>
 
 
@@ -426,6 +459,9 @@ footer:hover {
 <li>Tambahkan mie & topping</li>
 </ol>
 </div>
+  <button class="download-btn" onclick="downloadCard(this)">
+📥 Download Recipe
+</button>
 </div>
 
 
@@ -471,6 +507,9 @@ footer:hover {
 <li>Sajikan dengan mie & topping</li>
 </ol>
 </div>
+  <button class="download-btn" onclick="downloadCard(this)">
+📥 Download Recipe
+</button>
 </div>
 
 
@@ -524,6 +563,9 @@ footer:hover {
 <li>Tambahkan mie & topping</li>
 </ol>
 </div>
+  <button class="download-btn" onclick="downloadCard(this)">
+📥 Download Recipe
+</button>
 </div>
 
   <!-- 🧩 CUSTOM TOPPING STATION -->
@@ -587,9 +629,13 @@ footer:hover {
 <li>Cocok untuk konsep “ramen kekinian / seblak style”</li>
 </ul>
 </div>
+  <button class="download-btn" onclick="downloadCard(this)">
+📥 Download Recipe
+</button>
 </div>
 </div>
-
+  
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script>
 const cards = document.querySelectorAll(".card");
 
@@ -598,6 +644,30 @@ cards.forEach(card => {
     card.classList.toggle("active");
   });
 });
+</script>
+ <script>
+function downloadCard(button) {
+  const card = button.closest(".card");
+
+  html2canvas(card, {
+    scale: 4,
+    useCORS: true,
+    backgroundColor: null
+  }).then(canvas => {
+
+    const link = document.createElement("a");
+
+    // ✅ AMBIL NAMA DARI JUDUL CARD
+    const title = card.querySelector("h2").innerText;
+
+    // ✅ FORMAT NAMA FILE
+    link.download = title.replace(/\s+/g, "-") + ".png";
+
+    link.href = canvas.toDataURL("image/png", 1.0);
+
+    link.click();
+  });
+}
 </script>
 <footer>
   <div class="footer-content">
