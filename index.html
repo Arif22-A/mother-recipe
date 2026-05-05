@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signature Ramen Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: #fff;
+  padding: 40px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.section-title {
+  margin-top: 40px;
+  margin-bottom: 15px;
+  font-size: 20px;
+  opacity: 0.8;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(12px);
+  transition: 0.3s;
+  cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  background: rgba(255,255,255,0.08);
+}
+
+.card h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.desc {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 10px;
+}
+
+.content {
+  max-height: 0;
+  overflow: hidden;
+  transition: 0.4s ease;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.card.active .content {
+  max-height: 800px;
+  margin-top: 10px;
+}
+
+ul {
+  margin-left: 15px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  margin-bottom: 10px;
+}
+
+.halal {
+  background: #00c853;
+}
+
+.nonhalal {
+  background: #d50000;
+}
+
+footer {
+  margin-top: 60px;
+  padding: 30px 20px;
+  text-align: center;
+  background: rgba(255,255,255,0.03);
+  border-top: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+}
+
+.footer-content p {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+.tagline {
+  margin-top: 5px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  opacity: 0.4;
+}
+
+footer:hover {
+  background: rgba(255,255,255,0.06);
+  transition: 0.3s;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🍜 SIGNATURE RAMEN PREMIUM</h1>
+
+<div class="section-title">HALAL SERIES</div>
+<div class="container">
+
+<div class="card">
+<div class="badge halal">HALAL</div>
+<h2>🔥 Chicken Paitan Black Garlic</h2>
+<p class="desc">Creamy, gurih, smoky premium taste</p>
+<div class="content">
+<b>Kaldu:</b>
+<ul>
+<li>Tulang ayam: 500 gr</li>
+<li>Air: 1.5 liter</li>
+<li>Jahe: 10 gr</li>
+<li>Bawang putih: 15 gr</li>
+<li>Daun bawang: 20 gr</li>
+</ul>
+
+<b>Tare:</b>
+<ul>
+<li>Kecap asin: 20 ml</li>
+<li>Gula: 5 gr</li>
+<li>Air: 10 ml</li>
+</ul>
+
+<b>Aroma Oil:</b>
+<ul>
+<li>Minyak ayam: 10 ml</li>
+<li>Black garlic oil: 5 ml</li>
+</ul>
+
+<b>Topping:</b>
+<ul>
+<li>Ayam chashu: 80 gr</li>
+<li>Telur: 1 pcs</li>
+<li>Jamur: 20 gr</li>
+</ul>
+</div>
+</div>
+
+<div class="card">
+<div class="badge halal">HALAL</div>
+<h2>🌶 Spicy Tori Miso</h2>
+<p class="desc">Pedas gurih cocok lidah Indo</p>
+<div class="content">
+<ul>
+<li>Kaldu ayam: 400 ml</li>
+<li>Miso: 25 gr</li>
+<li>Chili paste: 10 gr</li>
+<li>Minyak cabai: 10 ml</li>
+<li>Ayam: 80 gr</li>
+<li>Jagung: 30 gr</li>
+</ul>
+</div>
+</div>
+
+<div class="card">
+<div class="badge halal">HALAL</div>
+<h2>🍛 Curry Ramen</h2>
+<p class="desc">Fusion unik Jepang-Indonesia</p>
+<div class="content">
+<ul>
+<li>Kaldu ayam: 400 ml</li>
+<li>Kari: 20 gr</li>
+<li>Santan: 30 ml</li>
+<li>Ayam katsu: 100 gr</li>
+<li>Kentang & wortel</li>
+</ul>
+</div>
+</div>
+
+</div>
+
+<div class="section-title">NON HALAL SERIES</div>
+<div class="container">
+
+<div class="card">
+<div class="badge nonhalal">NON HALAL</div>
+<h2>🔥 Tonkotsu Classic</h2>
+<p class="desc">Authentic Jepang banget</p>
+<div class="content">
+<ul>
+<li>Tulang babi: 700 gr</li>
+<li>Air: 2 liter</li>
+<li>Rebus 8-12 jam</li>
+<li>Pork chashu: 80 gr</li>
+</ul>
+</div>
+</div>
+
+<div class="card">
+<div class="badge nonhalal">NON HALAL</div>
+<h2>🌶 Spicy Tonkotsu Bomb</h2>
+<p class="desc">Pedas brutal viral menu</p>
+<div class="content">
+<ul>
+<li>Kaldu tonkotsu: 400 ml</li>
+<li>Chili oil: 15 ml</li>
+<li>Pork belly: 100 gr</li>
+<li>Cabai rawit</li>
+</ul>
+</div>
+</div>
+
+<div class="card">
+<div class="badge nonhalal">NON HALAL</div>
+<h2>🧄 Garlic Butter Pork</h2>
+<p class="desc">Rich creamy premium</p>
+<div class="content">
+<ul>
+<li>Kaldu tonkotsu: 400 ml</li>
+<li>Butter: 15 gr</li>
+<li>Bawang putih: 10 gr</li>
+<li>Pork slice: 90 gr</li>
+</ul>
+</div>
+</div>
+
+</div>
+
+<script>
+const cards = document.querySelectorAll(".card");
+
+cards.forEach(card => {
+  card.addEventListener("click", () => {
+    card.classList.toggle("active");
+  });
+});
+</script>
+<footer>
+  <div class="footer-content">
+    <p>© 2026 Orderine by O-One Engine</p>
+    <p class="tagline">Smart Restaurant System</p>
+  </div>
+</footer>
+</body>
+</html>
