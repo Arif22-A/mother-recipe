@@ -143,10 +143,112 @@ footer:hover {
   transform: scale(1.05);
   opacity: 0.9;
 }
+
+
+/* 🔥 CONTAINER GLOBAL */
+body {
+  padding: 20px;
+}
+
+.main-wrapper {
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* 🔥 TITLE RESPONSIVE */
+h1 {
+  font-size: clamp(22px, 4vw, 40px);
+}
+
+/* 🔥 SECTION TITLE */
+.section-title {
+  font-size: clamp(16px, 2vw, 22px);
+}
+
+/* 🔥 GRID RESPONSIVE */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* 🔥 CARD */
+.card {
+  padding: clamp(15px, 2vw, 25px);
+  border-radius: 20px;
+}
+
+/* 🔥 TEXT RESPONSIVE */
+.card h2 {
+  font-size: clamp(16px, 2vw, 22px);
+}
+
+.desc {
+  font-size: clamp(12px, 1.5vw, 14px);
+}
+
+.content {
+  font-size: clamp(12px, 1.5vw, 14px);
+}
+
+/* 🔥 BUTTON */
+.download-btn {
+  width: 100%;
+  font-size: clamp(12px, 1.5vw, 14px);
+}
+
+/* 📱 MOBILE SMALL */
+@media (max-width: 480px) {
+  body {
+    padding: 15px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 📱 TABLET */
+@media (min-width: 768px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 💻 DESKTOP */
+@media (min-width: 1024px) {
+  .container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* 🖥 ULTRA WIDE / TV */
+@media (min-width: 1600px) {
+  .main-wrapper {
+    max-width: 1800px;
+  }
+
+  .container {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* 📺 EXTRA LARGE TV */
+@media (min-width: 2200px) {
+  .main-wrapper {
+    max-width: 2200px;
+  }
+
+  .container {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
 </style>
 </head>
 
 <body>
+
+<div class="main-wrapper">
 
 <h1>🍜 SIGNATURE RAMEN PREMIUM</h1>
 
@@ -634,6 +736,8 @@ footer:hover {
 </button>
 </div>
 </div>
+
+</div>
   
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script>
@@ -673,6 +777,11 @@ function downloadCard(button) {
     // 🔥 balikin tombol setelah capture
     btn.style.display = "block";
   });
+}
+</script>
+  <script>
+if (window.innerWidth > 1800) {
+  document.body.style.zoom = "1.1";
 }
 </script>
 <footer>
